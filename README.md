@@ -5,7 +5,7 @@
 
 ```bash
 # From GitHub (recommended -- not yet on PyPI)
-pip install https://github.com/hussain-alsaibai/tiny-semaphore.git
+pip install git+https://github.com/hussain-alsaibai/tiny-semaphore.git
 ```
 
 ## Why a Semaphore?

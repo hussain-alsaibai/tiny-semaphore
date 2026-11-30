@@ -4,7 +4,8 @@
 > Async-aware, fair FIFO semaphore. ~120 lines. No dependencies.
 
 ```bash
-pip install tiny-semaphore
+# From GitHub (recommended -- not yet on PyPI)
+pip install https://github.com/hussain-alsaibai/tiny-semaphore.git
 ```
 
 ## Why a Semaphore?
@@ -16,10 +17,12 @@ A semaphore limits how many operations can run simultaneously — and it works c
 ## Installation
 
 ```bash
-pip install tiny-semaphore
+pip install git+https://github.com/hussain-alsaibai/tiny-semaphore.git
 ```
 
-Or copy `semaphore.py` into your project. Zero dependencies.
+Not yet on PyPI -- `pip install tiny-semaphore` fails with "no matching
+distribution found". Or copy `semaphore.py` into your project. Zero
+dependencies.
 
 ## Quick Start
 
